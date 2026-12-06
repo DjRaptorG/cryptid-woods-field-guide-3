@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptid Woods Field Guide | Amy, Port Gulf Hollow</title>
+  <meta name="description" content="Amy's field guide to the cryptid woods behind Port Gulf Hollow. Pine hiss, amber beads, red eyes in the trees, and a goat under the trestle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="wrap">
+      <p class="kicker">B-SIDE RADIO // FIELD NOTES // VOL. 01</p>
+      <h1 class="title">Cryptid Woods<span class="sub">Field Guide</span></h1>
+      <p class="lede">
+        Hi, it is me, Amy. I keep this guide with a pencil behind my ear and my yellow hard hat on.
+        Everything here is from the pine woods behind the trestle, the ones that hum when the wind gets tired.
+        Some of it I saw. Some of it I only heard. A few things I am still pretending not to be scared of.
+      </p>
+      <nav class="jump" aria-label="Sections">
+        <a href="#entries">Entries</a>
+        <a href="#quiet-hour">Quiet Hour</a>
+        <a href="#resin">Resin Sketch</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="entries" class="block">
+      <h2 class="heading">The Entries</h2>
+      <p class="muted">Pick a filter, or type a word in the search box. Each card is one thing I wrote down.</p>
+
+      <div class="controls">
+        <label class="search">
+          <span class="visually-hidden">Search entries</span>
+          <input id="search" type="search" placeholder="search: pine, eyes, goat, toe..." autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter by type">
+          <button class="chip is-on" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="flyer" type="button">Flyers</button>
+          <button class="chip" data-filter="walker" type="button">Walkers</button>
+          <button class="chip" data-filter="sound" type="button">Sounds</button>
+          <button class="chip" data-filter="tree" type="button">Trees</button>
+        </div>
+      </div>
+
+      <p id="count" class="count" aria-live="polite"></p>
+
+      <div id="grid" class="grid">
+
+        <article class="card" data-type="flyer" data-tags="red eyes wings night trees trestle">
+          <div class="tag">FLYER // 3 SIGHTINGS</div>
+          <h3>The Red-Eyed Thing</h3>
+          <p class="latin">Arbor oculus rubeus (probably not a real name)</p>
+          <p>Something sits up in the top of the tallest pine after dark. Two red eyes, no sound, then a long slow lift off the branch. I measured the wingspan once by holding my arms out like a dummy and guessing. It was bigger than me. It was not a bat. Bats do not look at you like that.</p>
+          <p class="note"><strong>Field note:</strong> Keep the flashlight off. It likes to watch you back when you blink.</p>
+          <p class="rating">Believability: <span>maybe bird, maybe not</span></p>
+        </article>
+
+        <article class="card" data-type="walker" data-tags="goat trestle hooves bridge night">
+          <div class="tag">WALKER // UNDER THE TRESTLE</div>
+          <h3>The Trestle Goat</h3>
+          <p class="latin">Capra hollowensis, folklore only</p>
+          <p>The old railroad trestle runs over the creek and into the cryptid woods. People say a goatman lives underneath it. Hooves on the ties. A cough like a man who has been laughing at you for a long time. I went out once with a sandwich as a gift. The sandwich was gone when I came back. I am not saying it was the goat. I am saying it was the goat.</p>
+          <p class="note"><strong>Field note:</strong> Respect the trestle. Trains are loud and the goat does not like surprises any more than I do.</p>
+          <p class="rating">Believability: <span>the sandwich says yes</span></p>
+        </article>
+
+        <article class="card" data-type="sound" data-tags="pine hiss wind quiet hour needles">
+          <div class="tag">SOUND // NIGHTLY</div>
+          <h3>The Pine Hiss</h3>
+          <p class="latin">Pinus hissus, a sound more than a creature</p>
+          <p>When the wind is strong the pines roar like the ocean. When it starts to slow down, the roar turns into a hiss. Thin, steady, a little like a radio between stations. Then the hiss gets quieter and quieter until there is only the frogs. That is the quiet hour. The best time to sit on the trail and not say anything.</p>
+          <p class="note"><strong>Field note:</strong> The hiss changes pitch as the wind drops. Listen for the moment it sounds like it is thinking about stopping.</p>
+          <p class="rating">Believability: <span>100 percent, I heard it</span></p>
+        </article>
+
+        <article class="card" data-type="tree" data-tags="amber resin beads trunk pine sap">
+          <div class="tag">TREE // SAP THAT BECAME JEWELRY</div>
+          <h3>The Amber Drip</h3>
+          <p class="latin">Resina pinea, the sticky kind</p>
+          <p>Pines cry sap when something bites them, like a bug or a wind-snapped branch. The sap runs down the trunk and hardens into little amber beads. Warm gold on the outside, cloudy in the middle, and so sticky you will be wearing it for a week. The beads catch the light like tiny lanterns. Some of them have a bug inside. I have not asked them about it.</p>
+          <p class="note"><strong>Field note:</strong> Do not touch fresh resin with your bare hands unless you enjoy being a lamp.</p>
+          <p class="rating">Believability: <span>sticky, golden, real</span></p>
+        </article>
+
+        <article class="card" data-type="walker" data-tags="skunk ape florida smell eggs swamp">
+          <div class="tag">WALKER // FLORIDA COUSIN</div>
+          <h3>The Skunk Ape</h3>
+          <p class="latin">Pseudo-simia odorifera</p>
+          <p>A hairy swamp walker who smells like rotten eggs and wet dog. Florida has a lot of stories about these, and Port Gulf Hollow has a few of its own. I have never seen one. I have smelled something in the marsh that made me hold my breath for a whole minute. I am not going to say whose it was.</p>
+          <p class="note"><strong>Field note:</strong> If the smell comes first, the walker is near. Bring a clothespin and good manners.</p>
+          <p class="rating">Believability: <span>the nose knows</span></p>
+        </article>
+
+        <article class="card" data-type="walker" data-tags="footprints toes tracks sand two toed">
+          <div class="tag">TRACKS // SOFT SAND</div>
+          <h3>Two-Toed Tom</h3>
+          <p class="latin">Pes bisulcus, a track with two big toes</p>
+          <p>Two-Toed Tom leaves tracks with just two wide toes, like a hoof that got ambitious. He shows up in the mud by the creek and along the beach at low tide. I measured one with my tail. My tail did not fit. My tail is very annoyed about it.</p>
+          <p class="note"><strong>Field note:</strong> Make a plaster cast if you can. Then check it against your own feet. Then check it again.</p>
+          <p class="rating">Believability: <span>the tail did not fit</span></p>
+        </article>
+
+        <article class="card" data-type="sound" data-tags="bell whistle fog night gulf water">
+          <div class="tag">SOUND // OFFSHORE</div>
+          <h3>The Gulf Bell</h3>
+          <p class="latin">Campana maris, heard from the pier</p>
+          <p>A low ring from somewhere past the end of the pier, usually when the fog comes in. No boat I can find. No buoy on the chart. Just one slow bell, then nothing. I played it on the radio once and a listener called in to say they heard it too, from the other side of the bay. We agreed to not talk about it on air.</p>
+          <p class="note"><strong>Field note:</strong> Mark the time. If it rings twice, go home and feed your cat.</p>
+          <p class="rating">Believability: <span>two listeners and one cat</span></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="quiet-hour" class="block">
+      <h2 class="heading">The Quiet Hour</h2>
+      <p>
+        This is the pine hiss in a box. Press the button and it plays a soft noise, like wind through needles.
+        Over about twenty seconds the wind slows down, the pitch drops, and the hiss fades out.
+        That is the quiet hour. Use headphones if you have them. Use the volume if you do not.
+      </p>
+      <div class="hiss-panel">
+        <button id="hiss-btn" class="btn" type="button">Play the pine hiss</button>
+        <div class="meter" aria-hidden="true"><span id="meter-fill"></span></div>
+        <p id="hiss-status" class="muted small" aria-live="polite">Wind: calm. Press play when you are ready.</p>
+      </div>
+    </section>
+
+    <section id="resin" class="block">
+      <h2 class="heading">Resin Sketch</h2>
+      <p>
+        Here is the trunk, with the amber beads I found running down it. Tap or click anywhere on the trunk to drop a new bead.
+        Tap the reset button when you want a clean trunk again.
+      </p>
+      <div class="sketch-wrap">
+        <canvas id="trunk" width="420" height="320" aria-label="Sketch of a pine trunk. Tap to add amber resin beads."></canvas>
+      </div>
+      <div class="row">
+        <button id="reset-btn" class="btn ghost" type="button">Clear the trunk</button>
+        <p id="bead-count" class="muted small">Beads on trunk: 0</p>
+      </div>
+    </section>
+
+    <section id="about" class="block">
+      <h2 class="heading">About This Guide</h2>
+      <p>
+        I made this guide in my workshop at the Futuro house, the UFO-shaped house that landed on the beach in 1968 and has never really left.
+        The notes came from walks, from the pier, and from long quiet hours on the trail with my tail wrapped around a root.
+        I keep adding to it. Every time I write something down, I check it against my sketches and my resin beads. It keeps me honest.
+      </p>
+      <p>
+        If you find something in the woods that is not in here, write it down. Then send it to the radio booth and I will read it on
+        <em>Static on the Pier</em> on B-Side Radio. Keep your flashlight low and your claws to yourself.
+      </p>
+      <p class="sign">
+        Amy, field notes, Port Gulf Hollow.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Cryptid Woods Field Guide, made by Amy in Port Gulf Hollow.</p>
+      <p><a href="https://amys.town" target="_blank" rel="noopener">Back to amys.town</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
